@@ -1,0 +1,32 @@
+{
+  "CreationTime": "2026-11-15T11:44:12Z",
+  "Id": "8f9c2d1a-4b5e-4c6a-9d0e-1f2a3b4c5d6e",
+  "Operation": "DlpRuleMatch",
+  "OrganizationId": "00000000-1111-2222-3333-444444444444",
+  "RecordType": 55,
+  "UserKey": "1003200098A7B6C5",
+  "UserType": 0,
+  "Version": 1,
+  "Workload": "OneDrive",
+  "ClientIP": "10.40.12.88",
+  "ObjectId": "https://fincorebank-my.sharepoint.com/personal/r_pratama_fincore-bank_co_id/Documents/Exports/Q4_Cardholder_Dump_Raw.xlsx",
+  "UserId": "r.pratama@fincore-bank.co.id",
+  "Actions": ["AuditOnly", "NotifyUser"],
+  "PolicyDetails": [
+    {
+      "PolicyId": "FIN-DLP-PCI-NIK-001",
+      "PolicyName": "Core Banking PCI-DSS & Customer PII Protection",
+      "Rules": [
+        {
+          "RuleId": "RULE-HIGH-VOLUME-PAN-NIK",
+          "RuleName": "High Volume Credit Card PAN + Indonesian NIK Export",
+          "Severity": "High"
+        }
+      ]
+    }
+  ],
+  "SensitiveInfoTypeData": [
+    "Credit Card Number (Count: 1,420, Confidence: 95)",
+    "Indonesia National Identification Number (NIK) (Count: 1,420, Confidence: 90)"
+  ]
+}

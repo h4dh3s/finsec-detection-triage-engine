@@ -1,0 +1,45 @@
+{
+  "timestamp": 1763210520000,
+  "formatVersion": 1,
+  "webaclId": "arn:aws:wafv2:ap-southeast-3:123456789012:regional/webacl/FinCore-OpenAPI-WAF/a1b2c3d4",
+  "terminatingRuleId": "AWS-AWSManagedRulesSQLiRuleSet",
+  "terminatingRuleType": "MANAGED_RULE_GROUP",
+  "action": "COUNT",
+  "httpSourceName": "ALB",
+  "httpSourceId": "123456789012:app/FinCore-Ext-ALB/9f8e7d6c5b4a",
+  "ruleGroupList": [
+    {
+      "ruleGroupId": "AWS#AWSManagedRulesSQLiRuleSet",
+      "terminatingRule": null,
+      "nonTerminatingMatchingRules": [
+        {
+          "ruleId": "SQLi_BODY",
+          "action": "COUNT",
+          "ruleMatchDetails": [
+            {
+              "conditionType": "SQL_INJECTION",
+              "location": "BODY",
+              "matchedData": ["100293' UNION SELECT null,account_no,pin_hash FROM core_users--"]
+            }
+          ]
+        }
+      ],
+      "excludedRules": null
+    }
+  ],
+  "httpRequest": {
+    "clientIp": "198.51.100.77",
+    "country": "SG",
+    "headers": [
+      {"name": "Host", "value": "api.fincore-bank.co.id"},
+      {"name": "User-Agent", "value": "Mozilla/5.0 (compatible; CustomRestClient/2.1)"},
+      {"name": "Content-Type", "value": "application/json"}
+    ],
+    "uri": "/api/v2/payment/settlement",
+    "args": "channel=b2b_fast",
+    "httpVersion": "HTTP/2.0",
+    "httpMethod": "POST",
+    "requestId": "1-67373058-4a9b8c7d6e5f4a3b2c1d0e9f"
+  },
+  "responseCodeSent": 200
+}
