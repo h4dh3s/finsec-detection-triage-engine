@@ -118,7 +118,7 @@ finsec-detection-triage-engine/
 ## Quick Start
 
 ```bash
-git clone https://github.com/pepbritisnasetiawan/finsec-detection-triage-engine.git
+git clone https://github.com/h4dh3s/finsec-detection-triage-engine.git
 cd finsec-detection-triage-engine
 pip install -r requirements.txt
 python3 main.py
